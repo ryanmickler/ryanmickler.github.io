@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=6e92b018">
   <script>
     // Apply a saved theme before first paint; dark is the default.
     try {
@@ -241,41 +241,39 @@
               </figcaption>
             </figure>
           </div>
-          <div class="paper-groups">
-            <div class="paper-group" role="group" aria-labelledby="group-stanley">
-              <h4 class="paper-group-title" id="group-stanley">Stanley’s conjectures</h4>
-              <ol class="papers">
-                <li class="paper">
-                  <p class="paper-meta"><span>2024</span><span>Preprint</span></p>
-                  <h5 class="paper-title"><a href="https://arxiv.org/abs/2401.01582">The Stanley Conjecture Revisited</a></h5>
-                  <p class="paper-note">Proposes a “windowing” property for all Jack LR coefficients and a Jack version of the King–Tollu–Toumazet factorisation. Together they let a large class of coefficients be computed directly.</p>
-                  <p class="paper-links"><a href="https://arxiv.org/abs/2401.01582">arXiv:2401.01582</a></p>
-                </li>
-                <li class="paper">
-                  <p class="paper-meta"><span>2023</span><span>Preprint</span><span>with <a href="https://alexandersson.symmetricfunctions.com/">Per Alexandersson</a></span></p>
-                  <h5 class="paper-title"><a href="https://arxiv.org/abs/2309.13870">New Cases of the Strong Stanley Conjecture</a></h5>
-                  <p class="paper-note">Proves Stanley’s hook-product conjecture for rectangular unions, choosing the upper and lower hooks explicitly. Also conjectures an analogue for shifted Jack functions.</p>
-                  <p class="paper-links"><a href="https://arxiv.org/abs/2309.13870">arXiv:2309.13870</a></p>
-                </li>
-              </ol>
-            </div>
-            <div class="paper-group" role="group" aria-labelledby="group-structure">
-              <h4 class="paper-group-title" id="group-structure">Structure of Jack Littlewood–Richardson coefficients</h4>
-              <ol class="papers">
-                <li class="paper">
-                  <p class="paper-meta"><span>2026</span><span>Preprint</span></p>
-                  <h5 class="paper-title"><a href="https://arxiv.org/abs/2605.10608">Hidden Structure of Jack Littlewood–Richardson Coefficients</a></h5>
-                  <p class="paper-note">Argues that Jack LR coefficients are specialisations of new polynomials. For the triple (21, 21, 321) the polynomial is invariant under <i>S</i><sub>6</sub>&#8202;×&#8202;ℤ<sub>2</sub>, the automorphism group of the Johnson graph <i>J</i>(6,&#8202;3). The paper conjectures a factorisation on certain hyperplanes.</p>
-                  <p class="paper-links"><a href="https://arxiv.org/abs/2605.10608">arXiv:2605.10608</a></p>
-                </li>
-                <li class="paper">
-                  <p class="paper-meta"><span>2026</span><span>Preprint</span></p>
-                  <h5 class="paper-title"><a href="https://arxiv.org/abs/2606.17822">Congruences of Shifted Jack Littlewood–Richardson Coefficients</a></h5>
-                  <p class="paper-note">Proves a conjectured congruence: when two triples of partitions differ by moving a single box, their coefficients agree modulo the shared <i>α</i>-hook. Also proves a shifted Macdonald analogue, shows that the normalised shifted Macdonald coefficients are Laurent polynomials in <i>q</i> and <i>t</i>, and interprets both congruences as edge conditions on Hilbert schemes of points.</p>
-                  <p class="paper-links"><a href="https://arxiv.org/abs/2606.17822">arXiv:2606.17822</a></p>
-                </li>
-              </ol>
-            </div>
+          <div class="area-main">
+            <ol class="papers">
+              <li class="paper">
+                <p class="paper-meta"><span>2026</span><span>Lean 4 code</span></p>
+                <h4 class="paper-title"><a href="https://github.com/ryanmickler/StanleyConjecture">Stanley’s Conjectures in Lean 4</a></h4>
+                <p class="paper-note">Proves Stanley’s hook-product formula for a Jack LR coefficient whenever the Schur LR coefficient is 1 (his Conjecture 8.5). Also proves that the Jack LR coefficients are polynomials in <i>α</i> with nonnegative integer coefficients when <i>ν</i> is a hook, a case of his Conjecture 8.3. Both proofs assume some published theorems, listed in the repository.</p>
+                <p class="paper-links"><a href="https://github.com/ryanmickler/StanleyConjecture">GitHub</a></p>
+              </li>
+              <li class="paper">
+                <p class="paper-meta"><span>2026</span><span>Preprint</span></p>
+                <h4 class="paper-title"><a href="https://arxiv.org/abs/2606.17822">Congruences of Shifted Jack Littlewood–Richardson Coefficients</a></h4>
+                <p class="paper-note">Proves a conjectured congruence: when two triples of partitions differ by moving a single box, their coefficients agree modulo the shared <i>α</i>-hook. Also proves a shifted Macdonald analogue, shows that the normalised shifted Macdonald coefficients are Laurent polynomials in <i>q</i> and <i>t</i>, and interprets both congruences as edge conditions on Hilbert schemes of points.</p>
+                <p class="paper-links"><a href="https://arxiv.org/abs/2606.17822">arXiv:2606.17822</a></p>
+              </li>
+              <li class="paper">
+                <p class="paper-meta"><span>2026</span><span>Preprint</span></p>
+                <h4 class="paper-title"><a href="https://arxiv.org/abs/2605.10608">Hidden Structure of Jack Littlewood–Richardson Coefficients</a></h4>
+                <p class="paper-note">Argues that Jack LR coefficients are specialisations of new polynomials. For the triple (21, 21, 321) the polynomial is invariant under <i>S</i><sub>6</sub>&#8202;×&#8202;ℤ<sub>2</sub>, the automorphism group of the Johnson graph <i>J</i>(6,&#8202;3). The paper conjectures a factorisation on certain hyperplanes.</p>
+                <p class="paper-links"><a href="https://arxiv.org/abs/2605.10608">arXiv:2605.10608</a></p>
+              </li>
+              <li class="paper">
+                <p class="paper-meta"><span>2024</span><span>Preprint</span></p>
+                <h4 class="paper-title"><a href="https://arxiv.org/abs/2401.01582">The Stanley Conjecture Revisited</a></h4>
+                <p class="paper-note">Proposes a “windowing” property for all Jack LR coefficients and a Jack version of the King–Tollu–Toumazet factorisation. Together they let a large class of coefficients be computed directly.</p>
+                <p class="paper-links"><a href="https://arxiv.org/abs/2401.01582">arXiv:2401.01582</a></p>
+              </li>
+              <li class="paper">
+                <p class="paper-meta"><span>2023</span><span>Preprint</span><span>with <a href="https://alexandersson.symmetricfunctions.com/">Per Alexandersson</a></span></p>
+                <h4 class="paper-title"><a href="https://arxiv.org/abs/2309.13870">New Cases of the Strong Stanley Conjecture</a></h4>
+                <p class="paper-note">Proves Stanley’s hook-product conjecture for rectangular unions, choosing the upper and lower hooks explicitly. Also conjectures an analogue for shifted Jack functions.</p>
+                <p class="paper-links"><a href="https://arxiv.org/abs/2309.13870">arXiv:2309.13870</a></p>
+              </li>
+            </ol>
           </div>
         </article>
         <article class="area area--with-featured" id="quantum-integrability" aria-labelledby="area-4">
@@ -438,10 +436,10 @@
       <p>All four figures are computed live in your browser. <a href="#top">Back to top ↑</a></p>
     </div>
   </footer>
-  <script src="js/site.js" defer></script>
-  <script src="js/pants.js" defer></script>
-  <script src="js/lr.js" defer></script>
-  <script src="js/young.js" defer></script>
-  <script src="js/solitons.js" defer></script>
+  <script src="js/site.js?v=26aaaf9b" defer></script>
+  <script src="js/pants.js?v=d00a3972" defer></script>
+  <script src="js/lr.js?v=b297e435" defer></script>
+  <script src="js/young.js?v=9f4be0a1" defer></script>
+  <script src="js/solitons.js?v=2bee59be" defer></script>
 </body>
 </html>
