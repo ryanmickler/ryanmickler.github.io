@@ -40,6 +40,22 @@
     links.forEach((_, id) => { const s = document.getElementById(id); if (s) io.observe(s); });
   }
 
+  // Paper figures open larger when clicked.
+  const dialog = document.createElement('dialog');
+  dialog.className = 'fig-dialog';
+  dialog.addEventListener('click', () => dialog.close());
+  document.body.append(dialog);
+  document.querySelectorAll('.paper-fig').forEach((fig) => {
+    fig.querySelector('button').addEventListener('click', () => {
+      const big = document.createElement('figure');
+      big.append(...[...fig.querySelectorAll('img, figcaption')].map((el) => el.cloneNode(true)));
+      const img = big.querySelector('img');
+      dialog.style.setProperty('--ratio', img.getAttribute('width') / img.getAttribute('height'));
+      dialog.replaceChildren(big);
+      dialog.showModal();
+    });
+  });
+
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 })();

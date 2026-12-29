@@ -362,6 +362,36 @@ input[type="range"]::-moz-range-thumb {
 .paper-title a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
 .paper-venue { color: var(--ink-2); font-size: .98rem; margin-bottom: 8px; }
 .paper-note { color: var(--muted); font-size: .98rem; line-height: 1.55; margin-bottom: 10px; }
+.paper { display: flow-root; }
+
+/* A figure for each paper, beside its text. Built by make_figs.py. */
+.paper-fig { float: right; width: 240px; margin: 4px 0 14px 28px; }
+.paper-fig button {
+  display: block; width: 100%; padding: 0;
+  background: none; border: 0; cursor: zoom-in;
+}
+.paper-fig img { max-width: 100%; height: auto; margin-inline: auto; }
+.paper-fig figcaption, .fig-dialog figcaption { font-size: .84rem; line-height: 1.45; color: var(--muted); }
+.paper-fig figcaption { margin-top: 10px; }
+.paper-formula { margin: 2px 0 12px; color: var(--ink); }
+.paper-formula math { margin: 0; }
+.on-dark { display: block; }
+.on-light { display: none; }
+:root[data-theme="light"] .on-dark { display: none; }
+:root[data-theme="light"] .on-light { display: block; }
+
+.fig-dialog {
+  max-width: none; max-height: none; padding: 32px;
+  background: var(--bg); color: var(--ink);
+  border: 1px solid var(--rule); border-radius: 3px;
+  cursor: zoom-out;
+}
+.fig-dialog:focus-visible { outline: none; }
+.fig-dialog::backdrop { background: rgb(0 0 0 / .6); }
+.fig-dialog figure { margin: 0; }
+.fig-dialog img { width: min(760px, 100vw - 100px, (100vh - 190px) * var(--ratio)); height: auto; }
+.fig-dialog figcaption { margin-top: 20px; text-align: center; font-size: 1rem; }
+
 .paper-links { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0; }
 .paper-links a {
   font-family: var(--mono); font-size: .76rem; letter-spacing: .02em;
@@ -696,6 +726,8 @@ input[type="range"]::-moz-range-thumb {
   .pipeline li + li { border-top: 1px solid var(--rule); margin-top: 18px; }
   .pipeline li + li::before { left: 0; }
   .cv > div { grid-template-columns: minmax(0, 1fr); }
+  .paper-fig { float: none; margin: 16px auto 20px; }
+  .paper-fig figcaption { text-align: center; }
 }
 
 /* --------------------------------------------------------------- print */
@@ -707,7 +739,7 @@ input[type="range"]::-moz-range-thumb {
     --accent: #000; --accent-2: #000;
   }
   body { font-size: 10.5pt; }
-  .site-header, .plate, .latest, .skip, .site-footer p:last-child { display: none !important; }
+  .site-header, .plate, .paper-fig, .latest, .skip, .site-footer p:last-child { display: none !important; }
   .hero { display: block; padding: 0 0 12pt; }
   .hero h1 { font-size: 26pt; margin-bottom: 8pt; }
   .section { padding-block: 14pt; break-inside: auto; }
